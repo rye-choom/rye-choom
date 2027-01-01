@@ -26,11 +26,13 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 ## Recent Activity
 
 <p align="left">
-  <img src="./assets/stats.svg" width="48%" alt="rye's GitHub Stats" />
-  <img src="./assets/langs.svg" width="48%" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rye-choom&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=rye-choom&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Most Used Languages" />
 </p>
 
-<img src="./assets/graph.svg" width="100%" alt="rye's Contribution Graph" />
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rye-choom&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
+</p>
 
 ---
 
