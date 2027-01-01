@@ -7,7 +7,7 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 ## 🚀 About Me
 - **Education:** BS Information Technology — Bulacan State University (BSU)
 - **Current Goal:** Shipping portfolio-ready builds and sharpening full-stack & game-dev fundamentals
-- **What I Build:** Interactive Figma flows, Java OOP systems, and Godot 2D/3D games
+- **What I Build:** Interactive Figma flows, Java OOP systems, Pixel-art assets and Godot 2D/3D games
 - **Open To:** Internships, dev/art collabs, and game jams
 - **Credentials:** SmartBridge Salesforce AgentBlazer Champion • Cisco Networking
 
