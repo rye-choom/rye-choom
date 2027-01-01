@@ -9,7 +9,7 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 - **Current Goal:** Shipping portfolio-ready builds and sharpening full-stack & game-dev fundamentals
 - **What I Build:** Interactive Figma flows, Java OOP systems, and Godot 2D/3D games
 - **Open To:** Internships, dev/art collabs, and game jams
-- **Credentials:** Earned certifications in networking and cloud/AI workflows — view my Certifications & Awards repository
+- **Credentials:** Earned certifications in networking and cloud/AI workflows — view my [Certifications & Awards](https://github.com/rye-choom/certifications-and-awards) repository
 
 ---
 
