@@ -30,15 +30,15 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 <table>
   <tr>
     <td valign="top" width="48%">
-      <img src="YOUR_STATS_CARD_URL" width="100%" alt="GitHub Stats" />
+      <img src=<img src="https://github-readme-stats.vercel.app/api?username=rye-choom&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats"/>
     </td>
     <td valign="top" width="52%">
-      <img src="YOUR_TOP_LANGS_CARD_URL" width="100%" alt="Most Used Languages" />
+     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rye-choom&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Most Used Languages" />
     </td>
   </tr>
 </table>
 
-<img src="YOUR_CONTRIBUTION_GRAPH_URL" width="100%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rye-choom&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
 
 ---
 
