@@ -1,29 +1,29 @@
-# Hi there, I'm Ryan (`rye-choom`) 👋
+# Sup, I'm Ryan (`rye-choom`) 🕹️
 
 BSIT student at **Bulacan State University (BSU)** building practical software, UI/UX prototypes, and 2D/3D games on the path to software engineering.
 
 ---
 
-## 🚀 About Me
+## 🧠 About Me
 - **Education:** BS Information Technology — Bulacan State University (BSU)
 - **Current Goal:** Shipping portfolio-ready builds and sharpening full-stack & game-dev fundamentals
 - **What I Build:** Interactive Figma flows, Java OOP systems, and Godot 2D/3D games
 - **Open To:** Internships, dev/art collabs, and game jams
-- **Credentials:** SmartBridge Salesforce AgentBlazer Champion • Cisco Networking
+- **Credentials:** Earned certifications in networking and cloud/AI workflows — view my Certifications & Awards repository
 
 ---
 
 ## 🛠️ Languages, Engines & Tools
 
 **Languages**
-- Java • GDScript • HTML5 • CSS3 • SQL
+- Java • JavaScript • GDScript • HTML5 • CSS3 • C++ • SQL
 
 **Engines, Tools & Platforms**
 - Godot Engine • NetBeans • Git • GitHub • Figma • Canva
 
 ---
 
-## Recent Activity
+## ⚡ Recent Activity
 
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=rye-choom&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
@@ -43,4 +43,5 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 ---
 
 ## 📫 Connect With Me
-- **GitHub:** [github.com/rye-choom](https://github.com/rye-choom)
+- 🐙 **GitHub:** [github.com/rye-choom](https://github.com/rye-choom)
+- 📧 **Email:**  [ryangabrielsantos02@gmail.com](mailto:ryangabrielsantos02@gmail.com)
