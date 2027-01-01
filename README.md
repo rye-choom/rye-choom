@@ -43,5 +43,5 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 ---
 
 ## 📫 Connect With Me
-- 🎮 **Itch.io:** [Merlin.bruv.itch.io](https://itch.io)
+- 🎮 **Itch.io:** [https://merlinbruv.itch.io/](https://itch.io)
 - 📧 **Email:**  [ryangabrielsantos02@gmail.com](mailto:ryangabrielsantos02@gmail.com)
