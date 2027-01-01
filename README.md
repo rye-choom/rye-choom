@@ -43,5 +43,5 @@ BSIT student at **Bulacan State University (BSU)** building practical software, 
 ---
 
 ## 📫 Connect With Me
-- 🐙 **GitHub:** [github.com/rye-choom](https://github.com/rye-choom)
+- 🎮 **Itch.io:** [Merlin.bruv.itch.io](https://itch.io)
 - 📧 **Email:**  [ryangabrielsantos02@gmail.com](mailto:ryangabrielsantos02@gmail.com)
